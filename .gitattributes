@@ -1,0 +1,4 @@
+# 保证不同机器上的技能文件字节与校验值一致。
+skills/** -text
+skills.sha256 text eol=lf
+*.command text eol=lf
